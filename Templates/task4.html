@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Your {{data.year}} in music</title>
+</head>
+<body>
+    <h1>Your {{data.year}} in music</h1>
+    <h2>Minutes listened:</h2>
+    <p>{{data.minutes}} minutes</p>
+    <h2>Top Artists:</h2>
+    <ol>
+        {% for artist in data.top_artists %}
+        <li>{{artist.name}}-{{artist.minutes}} minutes </li>
+        {%endfor%}
+    </ol>
+    <h2>Top Tracks</h2>
+    <ol>
+        {% for track in data.top_tracks %}
+        <li>{{ track.name }} by {{ track.artist }} ({{ track.plays }} plays)</li>
+        {% endfor %}
+    </ol>
+</body>
+</html>
