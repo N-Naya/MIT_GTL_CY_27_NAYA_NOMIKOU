@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>2af9bbd4-9bd4-455e-9363-81e601b4e287</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>task4.py</StartupFile>
+    <StartupFile>TASK4\task4.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -21,27 +21,37 @@
     <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="task1.py">
+    <Compile Include="TASK1\task1.py">
       <SubType>Code</SubType>
     </Compile>
-    <Compile Include="task2.py">
+    <Compile Include="TASK2\task2.py">
       <SubType>Code</SubType>
     </Compile>
-    <Compile Include="task3.py">
+    <Compile Include="TASK3\task3.py">
       <SubType>Code</SubType>
     </Compile>
-    <Compile Include="task4.py">
+    <Compile Include="TASK4\task4.py">
       <SubType>Code</SubType>
     </Compile>
   </ItemGroup>
   <ItemGroup>
-    <Content Include="history.json" />
-    <Content Include="plays.txt" />
+    <Content Include="TASK4\history.json" />
+    <Content Include="TASK3\history.json" />
+    <Content Include="TASK1\plays.txt" />
+    <Content Include="TASK2\plays.txt" />
     <Content Include="README.md" />
-    <Content Include="Templates\task4.html" />
+    <Content Include="TASK2\README.md" />
+    <Content Include="TASK3\README.md" />
+    <Content Include="TASK4\README.md" />
+    <Content Include="TASK1\README.md" />
+    <Content Include="TASK4\Templates\task4.html" />
   </ItemGroup>
   <ItemGroup>
-    <Folder Include="Templates\" />
+    <Folder Include="TASK1\" />
+    <Folder Include="TASK2\" />
+    <Folder Include="TASK3\" />
+    <Folder Include="TASK4\" />
+    <Folder Include="TASK4\Templates\" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
   <!-- Uncomment the CoreCompile target to enable the Build command in

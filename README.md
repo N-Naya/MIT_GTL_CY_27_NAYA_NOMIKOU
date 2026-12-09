@@ -12,13 +12,25 @@ Clone the GitHub repository (or download it as a ZIP file and extract it), then 
 
 Ensure the files are arranged as follows:
 `MIT_GTL_CY_27/
-├── task1.py
-├── task2.py
-├── task3.py
-├── task4.py
-├── history.json          
-└── templates
-    └── task4.html`  
+├── README.md              # General overview
+├── task1/
+│   ├── task1.py
+│   ├── plays.txt          # Sample input file for Task 1
+│   └── README.md          # Instructions on how to run Task 1
+├── task2/
+│   ├── task2.py
+│   ├── plays.txt          # Sample input file for Task 2
+│   └── README.md          # Instructions on how to run Task 2
+├── task3/
+│   ├── task3.py
+│   ├── history.json       # Sample input file for Task 3
+│   └── README.md          # Instructions on how to run Task 3
+└── task4/
+    ├── task4.py
+    ├── history.json       # Sample input file for Task 4
+    ├── templates/
+    │   └── task4.html     # HTML template for the web view
+    └── README.md          # Instructions on how to run Task 4`
 *Note: you can add more .json files to try the program with different data
 *Note: The `uploads/` folder is created automatically when `task4.py` starts
 
